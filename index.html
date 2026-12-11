@@ -146,7 +146,7 @@ function render(){
     return;
   }
   if(!S){app.innerHTML='<div class="loading">Loading...</div>';return}
-  let h=S.group&&S.group.demo?`<div class="demo">Practice game. Steph, Ryan and Traci here are stand-ins who answer instantly. Your real game is separate.</div>`:'';
+  let h=S.group&&S.group.demo?`<div class="demo">Test game. Some players here are stand-ins who answer instantly. Your real game is separate.</div>`:'';
   h+=alertsCard();
   const R=S.round;
   if(S.stage==='answer')h+=answerCard(R);
